@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kontakt — Poptat práci | Ginger Instal</title>
+<meta name="description" content="Poptávkový formulář a kontaktní údaje. Voda, topení, kanalizace v Karlovarském kraji.">
+<link rel="icon" type="image/png" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  .contact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:80px}
+  @media(max-width:880px){ .contact-grid{grid-template-columns:1fr 1fr} }
+  @media(max-width:480px){ .contact-grid{grid-template-columns:1fr} }
+  .cc{background:var(--elev);border:1px solid var(--border);border-radius:16px;padding:28px;transition:border-color .2s}
+  .cc:hover{border-color:var(--border-2)}
+  .cc .ic{width:42px;height:42px;border-radius:12px;background:rgba(224,122,44,.12);color:var(--orange);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+  .cc .ic svg{width:20px;height:20px}
+  .cc h4{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-3);font-weight:700;margin-bottom:8px}
+  .cc .v{color:var(--text);font-weight:600;font-size:1.02rem;display:block}
+  .cc small{color:var(--text-2);font-size:.85rem;display:block;margin-top:6px}
+</style>
+</head>
+<body>
+
+<div class="ticker"><div class="ticker-track">
+  <span>Voláme zpět do hodiny</span><span>Cenová nabídka zdarma</span><span>Pohotovost o víkendech</span>
+  <span>Voláme zpět do hodiny</span><span>Cenová nabídka zdarma</span><span>Pohotovost o víkendech</span>
+</div></div>
+
+<header class="main">
+  <div class="nav">
+    <a href="index.html" class="brand"><img src="assets/logo.webp" alt=""><div class="name">Ginger Instal<small>Cheb · Karlovarský kraj</small></div></a>
+    <nav class="links"><ul>
+      <li><a href="index.html">Domů</a></li>
+      <li><a href="sluzby.html">Služby</a></li>
+      <li><a href="reference.html">Reference</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="kontakt.html" class="active">Kontakt</a></li>
+    </ul></nav>
+    <a href="tel:+420725745882" class="cta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg> Zavolat</a>
+    <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Poptávka</span>
+    <h1>Pojďme to <em>probrat.</em></h1>
+    <p>Vyplňte krátký formulář a my se vám ozveme. Akutní havárie volejte rovnou — bereme telefon 24/7.</p>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:0">
+  <div class="multistep reveal">
+    <div class="progress">
+      <div class="bar active"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+      <div class="bar"></div>
+    </div>
+
+    <form id="poptavka">
+      <!-- KROK 1 -->
+      <div class="step-content active">
+        <h3>Čeho se to týká?</h3>
+        <p>Vyberte oblast, ve které potřebujete pomoc.</p>
+        <div class="options">
+          <label class="option">
+            <input type="radio" name="oblast" value="voda" checked>
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg></div>
+            <h4>Voda</h4>
+            <p>Baterie, WC, rozvody, úpravny</p>
+          </label>
+          <label class="option">
+            <input type="radio" name="oblast" value="topeni">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg></div>
+            <h4>Topení</h4>
+            <p>Soustavy, kotle, podlahovky</p>
+          </label>
+          <label class="option">
+            <input type="radio" name="oblast" value="kanal">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h6m6 0h6M9 6v12m6-12v12"/></svg></div>
+            <h4>Kanalizace</h4>
+            <p>Odpady, ucpání, čištění</p>
+          </label>
+          <label class="option">
+            <input type="radio" name="oblast" value="jine">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+            <h4>Nevím / Jiné</h4>
+            <p>Konzultace, dotaz</p>
+          </label>
+        </div>
+        <div class="step-actions">
+          <span></span>
+          <button type="button" class="btn btn-primary" data-next>Pokračovat <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+
+      <!-- KROK 2 -->
+      <div class="step-content">
+        <h3>Jak je to naléhavé?</h3>
+        <p>Pomůže nám to s plánováním termínu.</p>
+        <div class="options">
+          <label class="option">
+            <input type="radio" name="naleh" value="havarie" checked>
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+            <h4>Havárie — hned</h4>
+            <p>Teče, smrdí, je to akutní</p>
+          </label>
+          <label class="option">
+            <input type="radio" name="naleh" value="brzo">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <h4>Tento týden</h4>
+            <p>Nehoří, ale brzo</p>
+          </label>
+          <label class="option">
+            <input type="radio" name="naleh" value="planuju">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+            <h4>Plánuju do měsíce</h4>
+            <p>Mám čas vybírat</p>
+          </label>
+          <label class="option">
+            <input type="radio" name="naleh" value="dlouhodobe">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></div>
+            <h4>Dlouhodobě</h4>
+            <p>Plánuju rekonstrukci</p>
+          </label>
+        </div>
+        <div class="step-actions">
+          <button type="button" class="btn-text" data-prev>← Zpět</button>
+          <button type="button" class="btn btn-primary" data-next>Pokračovat <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+
+      <!-- KROK 3 -->
+      <div class="step-content">
+        <h3>Stručně popište situaci</h3>
+        <p>Pár vět co se děje. Klidně i orientační lokalitu.</p>
+        <div class="field">
+          <label>Popis</label>
+          <textarea name="popis" rows="5" placeholder="Např. 'Teče mi z výtoku pod umyvadlem, jsem v Chebu na sídlišti Skalka'"></textarea>
+        </div>
+        <div class="step-actions">
+          <button type="button" class="btn-text" data-prev>← Zpět</button>
+          <button type="button" class="btn btn-primary" data-next>Pokračovat <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+
+      <!-- KROK 4 -->
+      <div class="step-content">
+        <h3>Vaše kontakty</h3>
+        <p>Ozveme se vám během několika hodin (u havárií okamžitě).</p>
+        <div class="field"><label>Jméno a příjmení</label><input type="text" name="jmeno" required placeholder="Petr Novák"></div>
+        <div class="field"><label>Telefon</label><input type="tel" name="tel" required placeholder="+420 ..."></div>
+        <div class="field"><label>E-mail (nepovinné)</label><input type="email" name="email" placeholder="vas@email.cz"></div>
+        <div class="step-actions">
+          <button type="button" class="btn-text" data-prev>← Zpět</button>
+          <button type="submit" class="btn btn-primary">Odeslat poptávku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
+        </div>
+        <p style="font-size:11px;color:var(--text-3);margin-top:14px">Odesláním souhlasíte se zpracováním osobních údajů pro účely zpětného kontaktu.</p>
+      </div>
+    </form>
+  </div>
+
+  <div class="contact-grid">
+    <div class="cc reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg></div>
+      <h4>Telefon</h4>
+      <a class="v" href="tel:+420725745882">+420 725 745 882</a>
+      <small>Po–Pá 7–17 · Pohotovost o víkendech</small>
+    </div>
+    <div class="cc reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+      <h4>E-mail</h4>
+      <a class="v" href="mailto:zkorodovanej.instalater@gmail.com" style="font-size:.85rem;word-break:break-all">zkorodovanej.instalater@gmail.com</a>
+      <small>Odpovídáme do 24 hodin</small>
+    </div>
+    <div class="cc reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <h4>Sídlo</h4>
+      <span class="v">Cheb</span>
+      <small>Karlovarský kraj — Aš, Sokolov, K. Vary, Mariánské Lázně, Planá</small>
+    </div>
+    <div class="cc reveal">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/></svg></div>
+      <h4>Fakturace</h4>
+      <span class="v">Ginger Instal s.r.o.</span>
+      <small>Petr Hasoň · IČ: 24571041 · DIČ: CZ24571041</small>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <span class="eyebrow">Kde nás najdete</span>
+        <h2>Sídlíme v <em>Chebu.</em></h2>
+      </div>
+      <p class="lead">Přijedeme za vámi do celého Karlovarského kraje. Kancelář v Chebu slouží spíš k dohodám u kávy než k servisu — to děláme u vás.</p>
+    </div>
+
+    <div class="reveal" style="border:1px solid var(--border);border-radius:24px;overflow:hidden;background:var(--elev);position:relative">
+      <iframe
+        src="https://maps.google.com/maps?q=Cheb,Czech+Republic&t=&z=14&ie=UTF8&iwloc=&output=embed"
+        width="100%" height="520" style="border:0;display:block;filter:invert(.92) hue-rotate(180deg) saturate(.8);"
+        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Mapa — Cheb">
+      </iframe>
+      <div style="position:absolute;left:24px;bottom:24px;background:rgba(20,20,20,.85);backdrop-filter:blur(12px);border:1px solid var(--border);border-radius:14px;padding:18px 22px;max-width:300px">
+        <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+          <span style="width:10px;height:10px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px rgba(224,122,44,.25)"></span>
+          <strong style="color:var(--text);font-size:.95rem">Ginger Instal s.r.o.</strong>
+        </div>
+        <div style="color:var(--text-2);font-size:.85rem;line-height:1.5">Cheb, Karlovarský kraj<br>Po–Pá 7:00–17:00</div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Cheb,Czech+Republic" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;color:var(--orange);font-size:.85rem;font-weight:600;margin-top:12px">
+          Otevřít v Google Mapách
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="region-card reveal">
+      <div class="text">
+        <span class="eyebrow">Pokrytí kraje</span>
+        <h2>Karlovarský kraj <em>od Aše po Planou.</em></h2>
+        <p>Sídlíme v Chebu a primárně obsluhujeme Chebsko. Pro větší zakázky a havárie ale vyjíždíme do celého kraje.</p>
+        <div class="cities">
+          <span>Cheb</span><span>Aš</span><span>Sokolov</span><span>Karlovy Vary</span><span>Mariánské Lázně</span><span>Planá</span>
+        </div>
+      </div>
+      <div class="map"><img src="assets/pusobeni.png" alt="Mapa pokrytí"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="brand"><img src="assets/logo.webp" alt=""><div class="name">Ginger Instal<small>Cheb · Karlovarský kraj</small></div></a>
+        <p>Řemeslně poctivé instalatérské služby. Od 2010.</p>
+      </div>
+      <div><h5>Služby</h5><ul><li><a href="sluzby.html#voda">Vodoinstalace</a></li><li><a href="sluzby.html#topeni">Topení</a></li><li><a href="sluzby.html#kanalizace">Kanalizace</a></li></ul></div>
+      <div><h5>Kontakt</h5><ul><li><a href="tel:+420725745882">+420 725 745 882</a></li><li><a href="mailto:zkorodovanej.instalater@gmail.com">E-mail</a></li><li>Cheb</li></ul></div>
+      <div><h5>Firma</h5><ul><li>Ginger Instal s.r.o.</li><li>IČ: 24571041</li><li>DIČ: CZ24571041</li></ul></div>
+    </div>
+    <div class="foot-bottom"><div>© 2026 Ginger Instal s.r.o.</div><div>Design &amp; web · Tadeáš Ujváry</div></div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reference — Hotové realizace | Ginger Instal</title>
+<meta name="description" content="Galerie hotových instalatérských prací — koupelny, topení, kanalizace v Karlovarském kraji.">
+<link rel="icon" type="image/png" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  .filter{display:flex;gap:8px;justify-content:center;margin-bottom:48px;flex-wrap:wrap}
+  .filter button{background:transparent;border:1px solid var(--border);color:var(--text-2);padding:10px 22px;border-radius:999px;font-family:inherit;font-size:13px;font-weight:600;letter-spacing:.5px;cursor:pointer;transition:all .15s}
+  .filter button:hover{border-color:var(--border-2);color:var(--text)}
+  .filter button.active{background:var(--orange);color:#000;border-color:var(--orange)}
+</style>
+</head>
+<body>
+
+<div class="ticker"><div class="ticker-track">
+  <span>500+ realizací</span><span>15 let zkušeností</span><span>98 % doporučení</span><span>Karlovarský kraj</span>
+  <span>500+ realizací</span><span>15 let zkušeností</span><span>98 % doporučení</span><span>Karlovarský kraj</span>
+</div></div>
+
+<header class="main">
+  <div class="nav">
+    <a href="index.html" class="brand"><img src="assets/logo.webp" alt=""><div class="name">Ginger Instal<small>Cheb · Karlovarský kraj</small></div></a>
+    <nav class="links"><ul>
+      <li><a href="index.html">Domů</a></li>
+      <li><a href="sluzby.html">Služby</a></li>
+      <li><a href="reference.html" class="active">Reference</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul></nav>
+    <a href="kontakt.html" class="cta">Poptat práci <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Naše práce</span>
+    <h1>Vybrané <em>realizace.</em></h1>
+    <p>Více než 500 dokončených projektů napříč Karlovarským krajem. Tady je výběr těch, na které jsme nejvíc hrdí.</p>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:0">
+  <div class="filter reveal" id="filter">
+    <button class="active" data-cat="all">Vše</button>
+    <button data-cat="voda">Voda</button>
+    <button data-cat="topeni">Topení</button>
+    <button data-cat="kanal">Kanalizace</button>
+    <button data-cat="koupelny">Koupelny</button>
+  </div>
+
+  <div class="cases reveal" id="grid">
+    <div class="case span8 tall" data-cat="koupelny"><img src="https://picsum.photos/seed/ginger-r-1/1400/900" alt=""><div class="meta"><span class="tag">Rekonstrukce</span><h4>Kompletní rekonstrukce koupelny</h4><small>Cheb · 2025</small></div></div>
+    <div class="case span4 tall" data-cat="topeni"><img src="https://picsum.photos/seed/ginger-r-2/700/900" alt=""><div class="meta"><span class="tag">Topení</span><h4>Podlahové vytápění</h4><small>Aš · 2025</small></div></div>
+    <div class="case span4" data-cat="voda"><img src="https://picsum.photos/seed/ginger-r-3/600/450" alt=""><div class="meta"><span class="tag">Voda</span><h4>Rozvody novostavba RD</h4><small>K. Vary · 2024</small></div></div>
+    <div class="case span4" data-cat="kanal"><img src="https://picsum.photos/seed/ginger-r-4/600/450" alt=""><div class="meta"><span class="tag">Kanalizace</span><h4>Strojové čištění odpadu</h4><small>Mariánské Lázně · 2024</small></div></div>
+    <div class="case span4" data-cat="voda"><img src="https://picsum.photos/seed/ginger-r-5/600/450" alt=""><div class="meta"><span class="tag">Voda</span><h4>Domácí úpravna vody</h4><small>Sokolov · 2024</small></div></div>
+    <div class="case span6" data-cat="koupelny"><img src="https://picsum.photos/seed/ginger-r-6/900/600" alt=""><div class="meta"><span class="tag">Koupelna</span><h4>Walk-in sprchový kout</h4><small>Cheb · 2024</small></div></div>
+    <div class="case span6" data-cat="topeni"><img src="https://picsum.photos/seed/ginger-r-7/900/600" alt=""><div class="meta"><span class="tag">Topení</span><h4>Rekonstrukce otopné soustavy</h4><small>Karlovy Vary · 2023</small></div></div>
+    <div class="case span4" data-cat="koupelny"><img src="https://picsum.photos/seed/ginger-r-8/600/450" alt=""><div class="meta"><span class="tag">Koupelna</span><h4>Závěsné WC podomítkové</h4><small>Planá · 2023</small></div></div>
+    <div class="case span4" data-cat="kanal"><img src="https://picsum.photos/seed/ginger-r-9/600/450" alt=""><div class="meta"><span class="tag">Kanalizace</span><h4>Kompletní rozvody odpadů</h4><small>Sokolov · 2023</small></div></div>
+    <div class="case span4" data-cat="voda"><img src="https://picsum.photos/seed/ginger-r-10/600/450" alt=""><div class="meta"><span class="tag">Voda</span><h4>Automatické zavlažování</h4><small>Cheb · 2023</small></div></div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap reveal">
+    <h2>Líbí se vám <em>naše práce?</em></h2>
+    <p>Domluvme si schůzku a probereme co bychom mohli udělat pro vás.</p>
+    <div class="actions">
+      <a href="kontakt.html" class="btn btn-primary">Poptat zdarma <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="brand"><img src="assets/logo.webp" alt=""><div class="name">Ginger Instal<small>Cheb · Karlovarský kraj</small></div></a>
+        <p>Řemeslně poctivé instalatérské služby. Od 2010.</p>
+      </div>
+      <div><h5>Služby</h5><ul><li><a href="sluzby.html#voda">Vodoinstalace</a></li><li><a href="sluzby.html#topeni">Topení</a></li><li><a href="sluzby.html#kanalizace">Kanalizace</a></li></ul></div>
+      <div><h5>Kontakt</h5><ul><li><a href="tel:+420725745882">+420 725 745 882</a></li><li><a href="mailto:zkorodovanej.instalater@gmail.com">E-mail</a></li><li>Cheb</li></ul></div>
+      <div><h5>Firma</h5><ul><li>Ginger Instal s.r.o.</li><li>IČ: 24571041</li><li>DIČ: CZ24571041</li></ul></div>
+    </div>
+    <div class="foot-bottom"><div>© 2026 Ginger Instal s.r.o.</div><div>Design &amp; web · Tadeáš Ujváry</div></div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+<script>
+  document.querySelectorAll('#filter button').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('#filter button').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.cat;
+      document.querySelectorAll('#grid .case').forEach(c=>{
+        c.style.display = (cat==='all' || c.dataset.cat===cat) ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>

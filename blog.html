@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog — Rady od instalatéra | Ginger Instal</title>
+<meta name="description" content="Praktické rady od instalatéra s 15 lety praxe. Havárie, rekonstrukce, výběr kotle a další tipy.">
+<link rel="icon" type="image/png" href="assets/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<style>
+  .blog-feature{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center;background:var(--elev);border:1px solid var(--border);border-radius:24px;overflow:hidden;margin-bottom:64px}
+  @media(max-width:880px){ .blog-feature{grid-template-columns:1fr} }
+  .blog-feature .img{aspect-ratio:4/3;overflow:hidden}
+  .blog-feature .img img{width:100%;height:100%;object-fit:cover}
+  .blog-feature .body{padding:48px}
+  @media(max-width:880px){ .blog-feature .body{padding:32px} }
+  .blog-feature .cat{font-size:11px;color:var(--orange);text-transform:uppercase;letter-spacing:2px;font-weight:700;margin-bottom:16px}
+  .blog-feature h2{font-family:"Space Grotesk",sans-serif;font-size:clamp(1.6rem,3vw,2.4rem);letter-spacing:-.025em;font-weight:600;color:var(--text);line-height:1.1}
+  .blog-feature p{color:var(--text-2);margin-top:18px;font-size:1.02rem;line-height:1.6}
+  .blog-feature .meta{display:flex;gap:16px;align-items:center;margin-top:28px;color:var(--text-3);font-size:13px}
+  .blog-feature .meta strong{color:var(--text);font-weight:600}
+</style>
+</head>
+<body>
+
+<div class="ticker"><div class="ticker-track">
+  <span>Praktické rady</span><span>15 let v terénu</span><span>Aktualizováno týdně</span>
+  <span>Praktické rady</span><span>15 let v terénu</span><span>Aktualizováno týdně</span>
+</div></div>
+
+<header class="main">
+  <div class="nav">
+    <a href="index.html" class="brand"><img src="assets/logo.webp" alt=""><div class="name">Ginger Instal<small>Cheb · Karlovarský kraj</small></div></a>
+    <nav class="links"><ul>
+      <li><a href="index.html">Domů</a></li>
+      <li><a href="sluzby.html">Služby</a></li>
+      <li><a href="reference.html">Reference</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="kontakt.html">Kontakt</a></li>
+    </ul></nav>
+    <a href="kontakt.html" class="cta">Poptat práci <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+    <button class="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+  </div>
+</header>
+
+<section class="page-head">
+  <div class="wrap">
+    <span class="eyebrow">Blog</span>
+    <h1>Rady <em>od instalatéra.</em></h1>
+    <p>Co dělat, když praskne potrubí. Jak poznat, že je čas vyměnit kotel. Tipy z patnácti let v terénu.</p>
+  </div>
+</section>
+
+<section class="wrap" style="padding-top:0">
+  <article class="blog-feature reveal">
+    <div class="img"><img src="https://picsum.photos/seed/ginger-blog-feat/900/700" alt=""></div>
+    <div class="body">
+      <div class="cat">Havárie · Doporučujeme</div>
+      <h2>Praskla mi voda. Co dělat, než přijede instalatér?</h2>
+      <p>Tři minutové kroky, které vám můžou ušetřit desítky tisíc na škodách. Naučte se najít hlavní uzávěr, vědět kdy volat hasiče a co určitě nedělat. Konkrétně a bez balastu.</p>
+      <div class="meta"><strong>5 min čtení</strong>·<span>15. dubna 2026</span>·<span>Petr Hasoň</span></div>
+    </div>
+  </article>
+
+  <div class="blog-grid">
+    <a href="#" class="post reveal">
+      <div class="img"><img src="https://picsum.photos/seed/ginger-b-1/800/500" alt=""></div>
+      <div class="body">
+        <div class="cat">Topení</div>
+        <h3>Jak poznat, že je čas vyměnit kotel</h3>
+        <p>Pět varovných signálů, které byste neměli ignorovat. Plus orientační kalkulace co kolik stojí v roce 2026.</p>
+        <div class="meta"><span>8 min čtení</span><span class="read">Číst →</span></div>
+      </div>
+    </a>
+    <a href="#" class="post reveal">
+      <div class="img"><img src="https://picsum.photos/seed/ginger-b-2/800/500" alt=""></div>
+      <div class="body">
+        <div class="cat">Rekonstrukce</div>
+        <h3>Plánujete rekonstrukci koupelny? Tohle udělejte před tím</h3>
+        <p>Kontrolní seznam o devíti bodech, podle kterého jdeme my. Ušetříte si dva měsíce zbytečné práce.</p>
+        <div class="meta"><span>6 min čtení</span><span class="read">Číst →</span></div>
+      </div>
+    </a>
+    <a href="#" class="post reveal">
+      <div class="img"><img src="https://picsum.photos/seed/ginger-b-3/800/500" alt=""></div>
+      <div class="body">
+        <div class="cat">Voda</div>
+        <h3>Tvrdá voda v Karlovarském kraji — má smysl pořídit úpravnu?</h3>
+        <p>Praktický pohled na to, kdy se úpravna vody vyplatí, a kdy je to spíš marketing. Konkrétní příklady z Chebska.</p>
+        <div class="meta"><span>7 min čtení</span><span class="read">Číst →</span></div>
+      </div>
+    </a>
+    <a href="#" class="post reveal">
+      <div class="img"><img src="https://picsum.photos/seed/ginger-b-4/800/500" alt=""></div>
+      <div class="body">
+        <div class="cat">Kanalizace</div>
+        <h3>Ucpaný odpad — kdy zkusit krtek, a kdy volat profíka</h3>
+        <p>Tři typy ucpání a jak je rozeznat. Kdy je domácí spirála plýtvání času a kdy naopak vyřeší problém za pět minut.</p>
+        <div class="meta"><span>4 min čtení</span><span class="read">Číst →</span></div>
+      </div>
+    </a>
+    <a href="#" class="post reveal">
+      <div class="img"><img src="https://picsum.photos/seed/ginger-b-5/800/500" alt=""></div>
+      <div class="body">
+        <div class="cat">Topení</div>
+        <h3>Podlahové vytápění vs. radiátory — co se vyplatí v RD?</h3>
+        <p>Pro a proti obou systémů z pohledu pořizovaček, provozu a údržby. Plus naše zkušenost z desítek realizací.</p>
+        <div class="meta"><span>10 min čtení</span><span class="read">Číst →</span></div>
+      </div>
+    </a>
+    <a href="#" class="post reveal">
+      <div class="img"><img src="https://picsum.photos/seed/ginger-b-6/800/500" alt=""></div>
+      <div class="body">
+        <div class="cat">Voda</div>
+        <h3>Hospodaření s dešťovou vodou — jak začít</h3>
+        <p>Nejjednodušší krok k úspoře vody. Co potřebujete, kolik to stojí, a jaké jsou dotace v Karlovarském kraji.</p>
+        <div class="meta"><span>9 min čtení</span><span class="read">Číst →</span></div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap reveal">
+    <h2>Máte konkrétní <em>problém k vyřešení?</em></h2>
+    <p>Místo dalšího článku nám zavolejte. Poradíme přímo.</p>
+    <div class="actions">
+      <a href="tel:+420725745882" class="btn btn-primary">+420 725 745 882</a>
+      <a href="kontakt.html" class="btn btn-ghost">Napsat zprávu</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="brand"><img src="assets/logo.webp" alt=""><div class="name">Ginger Instal<small>Cheb · Karlovarský kraj</small></div></a>
+        <p>Řemeslně poctivé instalatérské služby. Od 2010.</p>
+      </div>
+      <div><h5>Služby</h5><ul><li><a href="sluzby.html#voda">Vodoinstalace</a></li><li><a href="sluzby.html#topeni">Topení</a></li><li><a href="sluzby.html#kanalizace">Kanalizace</a></li></ul></div>
+      <div><h5>Kontakt</h5><ul><li><a href="tel:+420725745882">+420 725 745 882</a></li><li><a href="mailto:zkorodovanej.instalater@gmail.com">E-mail</a></li><li>Cheb</li></ul></div>
+      <div><h5>Firma</h5><ul><li>Ginger Instal s.r.o.</li><li>IČ: 24571041</li><li>DIČ: CZ24571041</li></ul></div>
+    </div>
+    <div class="foot-bottom"><div>© 2026 Ginger Instal s.r.o.</div><div>Design &amp; web · Tadeáš Ujváry</div></div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
